@@ -49,7 +49,7 @@ The goal is to demonstrate the full analytics lifecycle — from **data preparat
 
 ## 📊 **Key Insights**
 - Identified top **5% of customers contributing to 40% of total revenue.**  
-- Found **seasonal spikes** in purchase behavior during holidays.  
+- Found **seasonal spikes** in purchase behavior during holidays.   
 - Discovered **product bundles** driving higher average order value (AOV).  
 - Segmented customers by loyalty score and purchase frequency to tailor marketing strategies.
 
