@@ -1,8 +1,7 @@
-# 🏢 **Corporate-Grade End-to-End Data Analytics Project**
+# 🏢 **Corporate-Grade End-to-End Data Analytics Project** 
 
 ## 📌 **Project Overview**
 This project simulates a **real-world business intelligence (BI) workflow**, showcasing how raw data can be transformed into actionable insights through **data engineering, analytics, and visualization**.  
-
 The goal is to demonstrate the full analytics lifecycle — from **data preparation** and **exploratory analysis** to **interactive dashboarding** and **business reporting**.
 
 ---
@@ -70,7 +69,6 @@ This project demonstrates the ability to deliver **end-to-end data analytics sol
 ---
 
 ## 📎 **Author**
-👤 **Omkar Zite**  
-📧 your.email@example.com  
-🔗 [LinkedIn Profile](https://linkedin.com/in/yourprofile)  
-💻 [GitHub Profile](https://github.com/yourusername)
+👤 **Omkar Zite**   
+🔗 [LinkedIn Profile](https://linkedin.com/in/omkar-zite1727)
+💻 [GitHub Profile](https://github.com/Omiii1727) .
